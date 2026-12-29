@@ -1,0 +1,7 @@
+[
+  {"tag":"main","container":{"name":"feed","width":640}},
+  {"tag":"article","parent":0,"attributes":{"class":"card"}},
+  {"tag":"h2","parent":1,"text":"Reading list"},
+  {"tag":"p","parent":1,"text":"New stories"},
+  {"tag":"a","parent":1,"attributes":{"href":"next.html"},"states":["hover"]}
+]

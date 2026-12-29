@@ -1,0 +1,14 @@
+@property --gutter {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 12px;
+}
+@scope (.feed) to (.excluded) {
+  :scope > article:has(> h2) {
+    --gutter: 5cqi;
+    padding-inline: var(--gutter) 16px;
+    border-inline-start: 3px solid rebeccapurple;
+    color: #2453ad;
+  }
+  h2 { font-size: clamp(18px, 4cqw, 32px) }
+}

@@ -1,0 +1,4 @@
+@layer base, wide;
+@import "base.css" layer(base);
+@import url("wide.css") layer(wide) supports(display:grid) screen and (min-width: 800px);
+p { font-size: 1.25rem }

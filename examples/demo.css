@@ -1,0 +1,31 @@
+/* Each element has its own entry in elements.json. */
+:root {
+    display: block;
+    color: #193046;
+    font-family: "Segoe UI", sans-serif;
+    font-size: 16px;
+}
+
+article.story {
+    display: block;
+    width: 75%;
+    padding: 1rem 2rem;
+    background-color: #f4f8fc;
+}
+
+.story > h1 {
+    display: block;
+    font-size: 2em;
+    margin: 0 0 0.5em;
+    color: teal;
+}
+
+p { display: block; margin: 0 0 12px; }
+.story .lead { color: navy; }
+#intro { color: #7c3aed; }
+a[href] { color: #0369a1 !important; }
+
+@media screen and (max-width: 600px) {
+    article.story { width: auto; padding: 12px; }
+    .story > h1 { font-size: 1.5rem; }
+}

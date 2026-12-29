@@ -1,0 +1,39 @@
+/* Compare this component at two widths and with --dark. */
+@layer base, cards;
+@layer base {
+  :root {
+    --accent: hsl(209 80% 40%);
+    --space: 8px;
+    --paper: white;
+    font: 16px/1.5 system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper: #101926; --accent: #70c6ff; color: white; }
+  }
+}
+@layer cards {
+  .card:has(> h2) {
+    display: grid;
+    grid-template-columns: 1fr;
+    background: var(--paper);
+    padding: calc(2 * var(--space));
+    border: 1px solid var(--accent);
+    border-radius: 12px;
+    gap: var(--space);
+    & > h2 {
+      color: var(--accent);
+      font-size: clamp(20px, 3vw, 36px);
+      margin: 0;
+    }
+    & > :is(a, button):hover { color: var(--accent); }
+    & > p::before { content: "Read "; font-weight: bold; }
+  }
+  @supports (display: grid) {
+    @media (width >= 48rem) {
+      .card:has(> h2) { grid-template-columns: 1fr 2fr; padding: 2rem; }
+    }
+  }
+  @container feed (min-width: 500px) {
+    .card > p { max-width: 30rem; }
+  }
+}
