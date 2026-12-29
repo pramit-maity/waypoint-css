@@ -1,0 +1,495 @@
+{
+ "nodes": [
+  {
+   "tag": "html",
+   "parent": null,
+   "attributes": {
+    "lang": "en"
+   }
+  },
+  {
+   "tag": "head",
+   "parent": 0,
+   "attributes": {}
+  },
+  {
+   "tag": "body",
+   "parent": 0,
+   "attributes": {}
+  },
+  {
+   "tag": "div",
+   "parent": 2,
+   "attributes": {
+    "class": "x"
+   }
+  },
+  {
+   "tag": "p",
+   "parent": 3,
+   "attributes": {
+    "class": "y"
+   }
+  },
+  {
+   "tag": "p",
+   "parent": 3,
+   "attributes": {}
+  },
+  {
+   "tag": "input",
+   "parent": 3,
+   "attributes": {
+    "required": ""
+   }
+  },
+  {
+   "tag": "input",
+   "parent": 3,
+   "attributes": {
+    "type": "range"
+   }
+  },
+  {
+   "tag": "input",
+   "parent": 3,
+   "attributes": {
+    "type": "hidden"
+   }
+  },
+  {
+   "tag": "input",
+   "parent": 3,
+   "attributes": {
+    "type": "checkbox",
+    "checked": ""
+   }
+  },
+  {
+   "tag": "button",
+   "parent": 3,
+   "attributes": {}
+  },
+  {
+   "tag": "input",
+   "parent": 3,
+   "attributes": {
+    "type": "radio"
+   }
+  },
+  {
+   "tag": "select",
+   "parent": 3,
+   "attributes": {}
+  },
+  {
+   "tag": "option",
+   "parent": 12,
+   "attributes": {}
+  },
+  {
+   "tag": "option",
+   "parent": 12,
+   "attributes": {}
+  },
+  {
+   "tag": "textarea",
+   "parent": 3,
+   "attributes": {
+    "placeholder": "hi"
+   }
+  },
+  {
+   "tag": "details",
+   "parent": 3,
+   "attributes": {
+    "open": ""
+   }
+  },
+  {
+   "tag": "fieldset",
+   "parent": 3,
+   "attributes": {
+    "disabled": ""
+   }
+  },
+  {
+   "tag": "legend",
+   "parent": 17,
+   "attributes": {}
+  },
+  {
+   "tag": "input",
+   "parent": 18,
+   "attributes": {}
+  },
+  {
+   "tag": "input",
+   "parent": 17,
+   "attributes": {
+    "type": "text"
+   }
+  },
+  {
+   "tag": "progress",
+   "parent": 3,
+   "attributes": {}
+  },
+  {
+   "tag": "span",
+   "parent": 3,
+   "attributes": {
+    "contenteditable": ""
+   }
+  },
+  {
+   "tag": "b",
+   "parent": 22,
+   "attributes": {}
+  }
+ ],
+ "expected": [
+  [
+   false,
+   []
+  ],
+  [
+   false,
+   []
+  ],
+  [
+   false,
+   []
+  ],
+  [
+   false,
+   []
+  ],
+  [
+   false,
+   []
+  ],
+  [
+   true,
+   []
+  ],
+  [
+   true,
+   [
+    3
+   ]
+  ],
+  [
+   true,
+   [
+    3
+   ]
+  ],
+  [
+   false,
+   []
+  ],
+  [
+   true,
+   []
+  ],
+  [
+   true,
+   [
+    3
+   ]
+  ],
+  [
+   false,
+   []
+  ],
+  [
+   false,
+   []
+  ],
+  [
+   true,
+   [
+    3
+   ]
+  ],
+  [
+   true,
+   [
+    3
+   ]
+  ],
+  [
+   true,
+   []
+  ],
+  [
+   true,
+   [
+    3
+   ]
+  ],
+  [
+   false,
+   []
+  ],
+  [
+   true,
+   []
+  ],
+  [
+   true,
+   [
+    17,
+    20
+   ]
+  ],
+  [
+   true,
+   [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    15,
+    19,
+    20
+   ]
+  ],
+  [
+   true,
+   [
+    6
+   ]
+  ],
+  [
+   true,
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18,
+    20,
+    21
+   ]
+  ],
+  [
+   true,
+   [
+    6,
+    15,
+    19,
+    22,
+    23
+   ]
+  ],
+  [
+   true,
+   [
+    9,
+    13
+   ]
+  ],
+  [
+   true,
+   [
+    9
+   ]
+  ],
+  [
+   true,
+   []
+  ],
+  [
+   true,
+   [
+    15
+   ]
+  ],
+  [
+   true,
+   [
+    11,
+    21
+   ]
+  ],
+  [
+   true,
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  ],
+  [
+   true,
+   [
+    7,
+    9,
+    10,
+    11,
+    12,
+    15,
+    17,
+    19
+   ]
+  ],
+  [
+   true,
+   [
+    6
+   ]
+  ],
+  [
+   true,
+   []
+  ],
+  [
+   true,
+   [
+    4
+   ]
+  ],
+  [
+   true,
+   [
+    0,
+    3,
+    19,
+    23
+   ]
+  ],
+  [
+   true,
+   [
+    0
+   ]
+  ],
+  [
+   true,
+   [
+    3
+   ]
+  ],
+  [
+   true,
+   [
+    3
+   ]
+  ],
+  [
+   true,
+   [
+    3
+   ]
+  ],
+  [
+   true,
+   [
+    3
+   ]
+  ],
+  [
+   false,
+   []
+  ],
+  [
+   true,
+   [
+    3
+   ]
+  ],
+  [
+   true,
+   [
+    16
+   ]
+  ],
+  [
+   true,
+   []
+  ]
+ ],
+ "selectors": [
+  "div:has(:has(p))",
+  "div:has(> :unknown, .x)",
+  "div:has(p::after)",
+  "div:has(p,::before)",
+  "div:has()",
+  "div:is()",
+  "div:where(.x,:unknown)",
+  "div:is(:unknown,.x)",
+  "div:not(:unknown,.x)",
+  "div:where(:unknown)",
+  "div:where(:is(:unknown),.x)",
+  "div:nth-child(1 of .x,:unknown)",
+  "div:nth-of-type(1 of .x)",
+  "div:is(.x,::before)",
+  "div:has(:is(.y,:bogus))",
+  "div:has(:is(:has(>p)))",
+  "div:has(> p:is(.y))",
+  ":lang('en')",
+  ":link",
+  ":disabled",
+  ":optional",
+  ":required",
+  ":read-only",
+  ":read-write",
+  ":checked",
+  ":default",
+  ":focus-within",
+  ":placeholder-shown",
+  ":indeterminate",
+  ":defined",
+  ":valid",
+  ":invalid",
+  "[type=BUTTON]",
+  "[class=Y i]",
+  ":only-child",
+  ":root",
+  "div:has(>p + p)",
+  "div:has(> p + p + input)",
+  "div:is([class=x],:invalid-xxx)",
+  "div:where([class=x],:invalid-xxx)",
+  "div:has(> :not(:unknown))",
+  "div:has( .x,.y)",
+  ":open",
+  ":popover-open"
+ ]
+}

@@ -1,0 +1,7 @@
+[
+  { "tag": "main" },
+  { "tag": "article", "parent": 0, "attributes": { "class": "story" } },
+  { "tag": "h1", "parent": 1 },
+  { "tag": "p", "parent": 1, "attributes": { "id": "intro", "class": "lead" } },
+  { "tag": "a", "parent": 3, "attributes": { "href": "next.html", "style": "color: red; font-weight: bold" } }
+]

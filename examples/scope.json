@@ -1,0 +1,7 @@
+[
+  {"tag":"main","attributes":{"class":"feed","dir":"rtl"},"container":{"name":"feed","width":600,"height":350}},
+  {"tag":"article","parent":0},
+  {"tag":"h2","parent":1,"text":"Inside the scope"},
+  {"tag":"aside","parent":0,"attributes":{"class":"excluded"}},
+  {"tag":"h2","parent":3,"text":"Outside the scope"}
+]

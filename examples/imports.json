@@ -1,0 +1,5 @@
+{
+  "base.css": "p { color: navy; padding: 6px }",
+  "wide.css": "@import 'tokens.css'; p { padding-inline: var(--space); color: seagreen }",
+  "tokens.css": ":root { --space: 24px }"
+}
