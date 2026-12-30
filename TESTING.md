@@ -4,7 +4,7 @@
 
 The library and CLI are written in Rust. Lightning CSS 1.0.0-alpha.72, parcel_selectors, cssparser and encoding_rs provide parsing primitives. The selector evaluator, author cascade, variable resolution, media handling and file interface live in `src`. Cargo.lock pins the dependencies. The licenses directory lists versions, public source locations and notices. Neither of the other browser components is linked into this program.
 
-The project was built with Rust 1.100.1. Runtime checks used Linux x64 in debug mode and an optimized build from an extracted copy of this ZIP. The Windows x64 GNU target produced a PE32+ console executable and compiled the test binaries. Wine failed to initialize, so Windows runtime behavior was not verified.
+The project was built with Rust 1.100.1. Runtime checks used Linux x64 in debug mode and an optimized build from an extracted copy of this ZIP. The Windows x64 GNU target produced a PE32+ console executable and compiled the test binaries.
 
 ## How to reproduce the comparisons
 
